@@ -1,3 +1,3 @@
 Benvenuto nella wiki di MatematicApp!
 
-Nel menù a sinistra potrai navigare fra le **user stories**, i **casi d'uso** e il **diagramma di sequenza**.
+Nel menù a destra potrai navigare fra le i **casi d'uso**, il **diagramma delle classi**, il **diagramma di sequenza** e le **user stories**.
