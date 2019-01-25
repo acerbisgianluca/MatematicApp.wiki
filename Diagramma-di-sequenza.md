@@ -1,1 +1,1 @@
-![Sequence Diagram](https://lh3.googleusercontent.com/n1SCIqDlee3R2tM6iMRPvqri96IFq_LrqLB9P8jboJhdZ9T6OoOPstU1UcUoQ1hz60d6XtNYhhOF2sHaZZMJ=w1920-h938)
+![Diagramma di sequenza](https://lh6.googleusercontent.com/3ekAAbOeuds3RNDbOQ7rx7kkWPHJOx-tfyIKtUL7braWAgC9a1T-n0_mOkyefuGhXIyg8M5S9mZbhS1TFVdt=w1920-h938)
