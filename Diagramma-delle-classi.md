@@ -1,1 +1,1 @@
-![Diagramma delle classi](https://lh3.googleusercontent.com/tlfeaXkrvOoO4G14sf7qU7ZIDH6j_alsqjwwaAyU4Fm6sFX3lUE023sby7IbVG8R0zdhIiqwNHQmdzCh3OKC=w1920-h938-rw)
+![Diagramma delle classi](https://i.imgur.com/EahG1rq.png)
