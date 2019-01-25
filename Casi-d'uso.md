@@ -1,1 +1,1 @@
-![Casi d'uso](https://lh3.googleusercontent.com/1FKk8o-YKZ4Rh53tjnPv20VJ5qy_0OgDxAI0uBotwPh-6SR_FFu6KWj0E_iQDRqF3pHkIwNkftSDTL7_NrOu=w1920-h938)
+![Casi d'uso](https://i.imgur.com/iNMPSJA.png)
