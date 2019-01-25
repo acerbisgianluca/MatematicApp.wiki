@@ -1,1 +1,1 @@
-![Diagramma di sequenza](https://i.imgur.com/EahG1rq.jpg)
+![Diagramma di sequenza](https://i.imgur.com/9Cj0x0o.jpg)
