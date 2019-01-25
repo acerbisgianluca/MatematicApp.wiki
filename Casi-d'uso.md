@@ -1,2 +1,1 @@
-* Utente => Inserimento espressione/scelta operazione da effettuare => Esecuzione da parte del sistema
-* Sistema => Legge l'input e determina se l'espressione inserita è un'espressione valida
+![Casi d'uso](https://lh3.googleusercontent.com/1FKk8o-YKZ4Rh53tjnPv20VJ5qy_0OgDxAI0uBotwPh-6SR_FFu6KWj0E_iQDRqF3pHkIwNkftSDTL7_NrOu=w1920-h938)
